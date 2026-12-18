@@ -1,0 +1,2 @@
+Run npm ci and npm run dev with Node 22+. Use npm run build for a static dist folder hosted at the domain root. Edit the sample items in main.jsx before launch. Cart and wishlist use localStorage. WhatsApp opens a draft for customer confirmation. No server or payment processing is included.
+Checkout is a frontend demo only. Delivery fees and payment options are illustrative. No orders are submitted through checkout.
